@@ -579,7 +579,7 @@
 	},
 	{
 		"seed": 83,
-		"nick": "ExyAI",
+		"nick": "Mr_Sewi",
 		"opponent": "Endercat1058",
 		"matchType": "Случайный подбор",
 		"registered": true
@@ -587,7 +587,7 @@
 	{
 		"seed": 84,
 		"nick": "Endercat1058",
-		"opponent": "ExyAI",
+		"opponent": "Mr_Sewi",
 		"matchType": "Случайный подбор",
 		"registered": true
 	},
