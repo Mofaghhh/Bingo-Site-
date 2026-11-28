@@ -677,7 +677,7 @@
 	},
 	{
 		"seed": 97,
-		"nick": "UVV0",
+		"nick": "WEAK_L",
 		"opponent": "Flaroq",
 		"matchType": "Случайный подбор",
 		"registered": true
@@ -685,7 +685,7 @@
 	{
 		"seed": 98,
 		"nick": "Flaroq",
-		"opponent": "UVV0",
+		"opponent": "WEAK_L",
 		"matchType": "Случайный подбор",
 		"registered": true
 	},
