@@ -1289,6 +1289,143 @@
 	padding: 12px 18px;
 	margin-bottom: 16px;
 	flex-wrap: wrap;
+	position: relative;
+}
+
+.bracket-search-wrapper {
+	position: relative;
+	flex: 1 1 240px;
+	max-width: 340px;
+	min-width: 200px;
+}
+
+.bracket-search-box {
+	position: relative;
+	display: flex;
+	align-items: center;
+	width: 100%;
+}
+
+.bracket-search-box input {
+	width: 100%;
+	background-color: #1d1724;
+	outline: 2px solid #482538;
+	border: 0;
+	color: #ffffff;
+	font-family: var(--minecraft-font);
+	font-size: 13px;
+	padding: 8px 32px 8px 12px;
+	box-shadow: 0 2px 0 0 #00000066 inset;
+	transition: outline-color 0.15s ease, background-color 0.15s ease;
+}
+
+.bracket-search-box input:focus {
+	outline-color: var(--accent);
+	background-color: #241c2e;
+}
+
+.bracket-search-clear {
+	position: absolute;
+	right: 8px;
+	background: transparent;
+	border: 0;
+	color: #8b7d99;
+	font-size: 16px;
+	font-weight: bold;
+	cursor: pointer;
+	padding: 2px 6px;
+	line-height: 1;
+}
+
+.bracket-search-clear:hover {
+	color: #ffffff;
+}
+
+.bracket-search-dropdown {
+	position: absolute;
+	top: calc(100% + 4px);
+	left: 0;
+	right: 0;
+	background-color: #16121d;
+	outline: 3px solid var(--minecraft-border-color);
+	box-shadow: 0 8px 24px #000000cc;
+	max-height: 320px;
+	overflow-y: auto;
+	z-index: 100;
+	padding: 4px 0;
+}
+
+.bracket-search-item {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+	padding: 8px 12px;
+	cursor: pointer;
+	border-bottom: 1px solid #231c2c;
+	transition: background-color 0.15s ease;
+}
+
+.bracket-search-item:last-child {
+	border-bottom: none;
+}
+
+.bracket-search-item:hover,
+.bracket-search-item.selected {
+	background-color: #2b1d36;
+}
+
+.bracket-search-avatar {
+	width: 24px;
+	height: 24px;
+	image-rendering: pixelated;
+	flex-shrink: 0;
+}
+
+.bracket-search-info {
+	display: flex;
+	flex-direction: column;
+	min-width: 0;
+	flex: 1;
+}
+
+.bracket-search-nick-row {
+	display: flex;
+	align-items: center;
+	gap: 6px;
+}
+
+.bracket-search-nick {
+	font-family: var(--minecraft-font);
+	font-size: 13px;
+	color: #ffffff;
+	font-weight: bold;
+	white-space: nowrap;
+	overflow: hidden;
+	text-overflow: ellipsis;
+}
+
+.bracket-search-seed {
+	font-family: var(--minecraft-font);
+	font-size: 11px;
+	color: var(--accent-light);
+	background: #25172e;
+	padding: 1px 5px;
+	border-radius: 2px;
+}
+
+.bracket-search-meta {
+	font-family: var(--minecraft-font);
+	font-size: 11px;
+	color: #9f96aa;
+	margin-top: 2px;
+}
+
+.bracket-search-empty {
+	padding: 12px;
+	text-align: center;
+	font-family: var(--minecraft-font);
+	font-size: 12px;
+	color: #8c8299;
 }
 
 .bracket-pool-tabs {

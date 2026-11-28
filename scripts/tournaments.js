@@ -790,7 +790,7 @@
 			targetIdx = seed - 65;
 		}
 
-		if (currentModeKey !== targetPool && currentModeKey !== 'all' && (currentModeKey !== 'finals' || seed > 16)) {
+		if (currentModeKey !== targetPool && currentModeKey !== 'all') {
 			switchMode(targetPool);
 			var tabBtn = document.querySelector('.bracket-pool-tabs [data-pool="' + targetPool + '"]');
 			if (tabBtn) {
@@ -799,12 +799,155 @@
 			}
 		}
 
-		highlightPath(0, targetIdx);
+		var rowIdx = (currentModeKey === 'all') ? (seed - 1) : targetIdx;
+		highlightPath(0, rowIdx);
+
+		// Center the highlighted slot in viewport
+		var targetSlot = slotLookup['0_' + rowIdx];
+		if (targetSlot) {
+			var slotY = parseFloat(targetSlot.getAttribute('y')) || 0;
+			var slotH = parseFloat(targetSlot.getAttribute('height')) || 28;
+			var vH = viewportWrapper.clientHeight || 680;
+			panY = Math.round(vH / 2 - (slotY + slotH / 2) * scale);
+			panX = Math.max(16, panX);
+			applyTransform(true);
+		}
 
 		var vp = document.getElementById('bracket-viewport');
 		if (vp) {
 			vp.scrollIntoView({ behavior: 'smooth', block: 'center' });
 		}
+	}
+
+	// Bracket search bar implementation
+	var bracketSearchInput = document.getElementById('bracket-search-input');
+	var bracketSearchClear = document.getElementById('bracket-search-clear');
+	var bracketSearchDropdown = document.getElementById('bracket-search-dropdown');
+
+	if (bracketSearchInput && bracketSearchDropdown) {
+		function getAvatarSrc(nick) {
+			return window.getPlayerAvatarUrl ? window.getPlayerAvatarUrl(nick, 32) : 'assets/avatars/' + encodeURIComponent(nick) + '.png';
+		}
+
+		function renderBracketSearchResults(query) {
+			var q = (query || '').trim().toLowerCase();
+			if (!q) {
+				bracketSearchDropdown.style.display = 'none';
+				bracketSearchDropdown.innerHTML = '';
+				if (bracketSearchClear) bracketSearchClear.style.display = 'none';
+				return;
+			}
+
+			if (bracketSearchClear) bracketSearchClear.style.display = 'block';
+
+			var roster = window.TOURNAMENT_ROSTER || [];
+			var matches = roster.filter(function (p) {
+				var nickMatch = p.nick && p.nick.toLowerCase().indexOf(q) !== -1;
+				var oppMatch = p.opponent && p.opponent.toLowerCase().indexOf(q) !== -1;
+				return nickMatch || oppMatch;
+			});
+
+			bracketSearchDropdown.innerHTML = '';
+
+			var isRu = document.documentElement.lang !== 'en';
+			if (matches.length === 0) {
+				var empty = document.createElement('div');
+				empty.className = 'bracket-search-empty';
+				empty.textContent = isRu ? 'Игрок не найден в сетке' : 'No player found in bracket';
+				bracketSearchDropdown.appendChild(empty);
+				bracketSearchDropdown.style.display = 'block';
+				return;
+			}
+
+			var frag = document.createDocumentFragment();
+			matches.slice(0, 10).forEach(function (player) {
+				var item = document.createElement('div');
+				item.className = 'bracket-search-item';
+
+				var img = document.createElement('img');
+				img.className = 'bracket-search-avatar';
+				img.src = getAvatarSrc(player.nick);
+				img.alt = player.nick;
+				img.loading = 'lazy';
+				img.onerror = function () {
+					var nick = encodeURIComponent(player.nick);
+					if (this.src.indexOf('assets/avatars') !== -1) {
+						this.src = 'https://crafthead.net/helm/' + nick + '/32';
+					} else {
+						this.onerror = null;
+						this.src = 'https://mineskin.eu/helm/' + nick + '/32';
+					}
+				};
+
+				var info = document.createElement('div');
+				info.className = 'bracket-search-info';
+
+				var nickRow = document.createElement('div');
+				nickRow.className = 'bracket-search-nick-row';
+
+				var nick = document.createElement('span');
+				nick.className = 'bracket-search-nick';
+				nick.textContent = player.nick;
+
+				var seed = document.createElement('span');
+				seed.className = 'bracket-search-seed';
+				seed.textContent = '#' + (player.seed < 10 ? '0' : '') + player.seed;
+
+				nickRow.appendChild(nick);
+				nickRow.appendChild(seed);
+
+				var meta = document.createElement('span');
+				meta.className = 'bracket-search-meta';
+				var bracketLabel = player.seed <= 64 ? (isRu ? 'Сетка 1 (1–64)' : 'Bracket 1') : (isRu ? 'Сетка 2 (65–128)' : 'Bracket 2');
+				var vsLabel = player.opponent ? ((isRu ? 'против ' : 'vs ') + player.opponent) : '';
+				meta.textContent = bracketLabel + (vsLabel ? ' • ' + vsLabel : '');
+
+				info.appendChild(nickRow);
+				info.appendChild(meta);
+
+				item.appendChild(img);
+				item.appendChild(info);
+
+				item.addEventListener('click', function () {
+					highlightPlayerInBracket(player.seed);
+					bracketSearchDropdown.style.display = 'none';
+					bracketSearchInput.value = player.nick;
+				});
+
+				frag.appendChild(item);
+			});
+
+			bracketSearchDropdown.appendChild(frag);
+			bracketSearchDropdown.style.display = 'block';
+		}
+
+		bracketSearchInput.addEventListener('input', function (e) {
+			renderBracketSearchResults(e.target.value);
+		});
+
+		bracketSearchInput.addEventListener('keydown', function (e) {
+			if (e.key === 'Escape') {
+				bracketSearchDropdown.style.display = 'none';
+			} else if (e.key === 'Enter') {
+				var firstItem = bracketSearchDropdown.querySelector('.bracket-search-item');
+				if (firstItem) firstItem.click();
+			}
+		});
+
+		if (bracketSearchClear) {
+			bracketSearchClear.addEventListener('click', function () {
+				bracketSearchInput.value = '';
+				bracketSearchDropdown.style.display = 'none';
+				bracketSearchClear.style.display = 'none';
+				clearSlotHover();
+			});
+		}
+
+		document.addEventListener('click', function (e) {
+			if (!bracketSearchInput.contains(e.target) && !bracketSearchDropdown.contains(e.target)) {
+				bracketSearchDropdown.style.display = 'none';
+			}
+		});
 	}
 
 	var rosterTabs = document.querySelectorAll('#roster-filter-tabs [data-filter]');
