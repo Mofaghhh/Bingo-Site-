@@ -20,16 +20,22 @@ Every new player begins with a placement calibration phase (first 5 matches). Ra
 
 ## 2. Leagues & Tier Divisions
 
-Bingo Ranked features 6 competitive tiers inspired by Minecraft materials:
+Bingo Ranked features 10 tiers with 3 divisions each (I, II, III). Each division spans exactly 200 ELO (30 ranks total):
 
-| Rank | ELO Range | Skill Profile |
-| --- | --- | --- |
-| **Copper** | 0 – 799 ELO | Entry tier for beginners. Exploring UI, basic craft routines, and first victories. |
-| **Iron** | 800 – 1199 ELO | Confident survivalists. Mastery over common recipes and biome routing. |
-| **Gold** | 1200 – 1499 ELO | Experienced players. Optimized resource routes, rapid cave exploration, and structure scouting. |
-| **Diamond** | 1500 – 1799 ELO | High competitive mastery. Completing difficult diagonals within minutes with strict clock management. |
-| **Emerald** | 1800 – 2099 ELO | Semi-pro players and tournament veterans. Mastery over niche mechanics and fast crafting. |
-| **Netherite** | 2100+ ELO | Elite server bracket. Top 100 speedrunners and Bingo champions. |
+| Tier | Division | ELO Range |
+| --- | --- | ---: |
+| **Copper** | I<br>II<br>III | 0 - 199<br>200 - 399<br>400 - 599 |
+| **Coal** | I<br>II<br>III | 600 - 799<br>800 - 999<br>1000 - 1199 |
+| **Quartz** | I<br>II<br>III | 1200 - 1399<br>1400 - 1599<br>1600 - 1799 |
+| **Lapis** | I<br>II<br>III | 1800 - 1999<br>2000 - 2199<br>2200 - 2399 |
+| **Redstone** | I<br>II<br>III | 2400 - 2599<br>2600 - 2799<br>2800 - 2999 |
+| **Iron** | I<br>II<br>III | 3000 - 3199<br>3200 - 3399<br>3400 - 3599 |
+| **Gold** | I<br>II<br>III | 3600 - 3799<br>3800 - 3999<br>4000 - 4199 |
+| **Emerald** | I<br>II<br>III | 4200 - 4399<br>4400 - 4599<br>4600 - 4799 |
+| **Diamond** | I<br>II<br>III | 4800 - 4999<br>5000 - 5199<br>5200 - 5399 |
+| **Netherite** | I<br>II<br>III | 5400 - 5599<br>5600 - 5799<br>5800+ |
+
+At ELO >= 5800, the maximum rank is awarded: **Netherite III**.
 
 ---
 
