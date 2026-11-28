@@ -1,7 +1,7 @@
-(function ()
+(function () {
 	'use strict';
 
-	// Official Tournament Roster (126 Registered Players, 29 Chosen Pairs, 2 Open Slots)
+	// Official Tournament Roster (127 Registered Players, 29 Chosen Pairs, 1 Open Slot)
 	var TOURNAMENT_ROSTER = [
 	{
 		"seed": 1,
@@ -425,15 +425,15 @@
 	},
 	{
 		"seed": 61,
-		"nick": "Слот 127",
+		"nick": "Spear2",
 		"opponent": "Teredex",
 		"matchType": "Случайный подбор",
-		"registered": false
+		"registered": true
 	},
 	{
 		"seed": 62,
 		"nick": "Teredex",
-		"opponent": "Слот 127",
+		"opponent": "Spear2",
 		"matchType": "Случайный подбор",
 		"registered": true
 	},
