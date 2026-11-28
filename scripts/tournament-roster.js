@@ -1,7 +1,7 @@
-(function () {
+(function ()
 	'use strict';
 
-	// Official Tournament Roster (128 Real Participants)
+	// Official Tournament Roster (126 Registered Players, 29 Chosen Pairs, 2 Open Slots)
 	var TOURNAMENT_ROSTER = [
 	{
 		"seed": 1,
@@ -131,771 +131,771 @@
 	},
 	{
 		"seed": 19,
-		"nick": "Coftek1773",
-		"opponent": "polonium67",
-		"matchType": "Выбранная пара",
-		"registered": true
-	},
-	{
-		"seed": 20,
-		"nick": "polonium67",
-		"opponent": "Coftek1773",
-		"matchType": "Выбранная пара",
-		"registered": true
-	},
-	{
-		"seed": 21,
 		"nick": "Krimpi",
 		"opponent": "SumberTheCreator",
 		"matchType": "Выбранная пара",
 		"registered": true
 	},
 	{
-		"seed": 22,
+		"seed": 20,
 		"nick": "SumberTheCreator",
 		"opponent": "Krimpi",
 		"matchType": "Выбранная пара",
 		"registered": true
 	},
 	{
-		"seed": 23,
+		"seed": 21,
 		"nick": "Mslan_G",
 		"opponent": "qStoryteller",
 		"matchType": "Выбранная пара",
 		"registered": true
 	},
 	{
-		"seed": 24,
+		"seed": 22,
 		"nick": "qStoryteller",
 		"opponent": "Mslan_G",
 		"matchType": "Выбранная пара",
 		"registered": true
 	},
 	{
-		"seed": 25,
+		"seed": 23,
 		"nick": "Fi6Ka",
 		"opponent": "Zavetyan",
 		"matchType": "Выбранная пара",
 		"registered": true
 	},
 	{
-		"seed": 26,
+		"seed": 24,
 		"nick": "Zavetyan",
 		"opponent": "Fi6Ka",
 		"matchType": "Выбранная пара",
 		"registered": true
 	},
 	{
-		"seed": 27,
-		"nick": "MeNotCloy",
-		"opponent": "UVV0",
-		"matchType": "Выбранная пара",
-		"registered": true
-	},
-	{
-		"seed": 28,
-		"nick": "UVV0",
-		"opponent": "MeNotCloy",
-		"matchType": "Выбранная пара",
-		"registered": true
-	},
-	{
-		"seed": 29,
+		"seed": 25,
 		"nick": "_JYSED_",
 		"opponent": "mirilop_",
 		"matchType": "Выбранная пара",
 		"registered": true
 	},
 	{
-		"seed": 30,
+		"seed": 26,
 		"nick": "mirilop_",
 		"opponent": "_JYSED_",
 		"matchType": "Выбранная пара",
 		"registered": true
 	},
 	{
-		"seed": 31,
+		"seed": 27,
 		"nick": "Itz_tTiCh_Ezz",
 		"opponent": "ArtMine_",
 		"matchType": "Выбранная пара",
 		"registered": true
 	},
 	{
-		"seed": 32,
+		"seed": 28,
 		"nick": "ArtMine_",
 		"opponent": "Itz_tTiCh_Ezz",
 		"matchType": "Выбранная пара",
 		"registered": true
 	},
 	{
-		"seed": 33,
+		"seed": 29,
 		"nick": "ArisNight",
 		"opponent": "Ib_Happy",
 		"matchType": "Выбранная пара",
 		"registered": true
 	},
 	{
-		"seed": 34,
+		"seed": 30,
 		"nick": "Ib_Happy",
 		"opponent": "ArisNight",
 		"matchType": "Выбранная пара",
 		"registered": true
 	},
 	{
-		"seed": 35,
+		"seed": 31,
 		"nick": "nuslya",
 		"opponent": "MarFik910",
 		"matchType": "Выбранная пара",
 		"registered": true
 	},
 	{
-		"seed": 36,
+		"seed": 32,
 		"nick": "MarFik910",
 		"opponent": "nuslya",
 		"matchType": "Выбранная пара",
 		"registered": true
 	},
 	{
-		"seed": 37,
+		"seed": 33,
 		"nick": "RIcsa5c",
 		"opponent": "LfyZ_",
 		"matchType": "Выбранная пара",
 		"registered": true
 	},
 	{
-		"seed": 38,
+		"seed": 34,
 		"nick": "LfyZ_",
 		"opponent": "RIcsa5c",
 		"matchType": "Выбранная пара",
 		"registered": true
 	},
 	{
-		"seed": 39,
+		"seed": 35,
 		"nick": "x_conya",
 		"opponent": "Me4o0n",
 		"matchType": "Выбранная пара",
 		"registered": true
 	},
 	{
-		"seed": 40,
+		"seed": 36,
 		"nick": "Me4o0n",
 		"opponent": "x_conya",
 		"matchType": "Выбранная пара",
 		"registered": true
 	},
 	{
-		"seed": 41,
+		"seed": 37,
 		"nick": "rivl_mas",
 		"opponent": "Ifritik",
 		"matchType": "Выбранная пара",
 		"registered": true
 	},
 	{
-		"seed": 42,
+		"seed": 38,
 		"nick": "Ifritik",
 		"opponent": "rivl_mas",
 		"matchType": "Выбранная пара",
 		"registered": true
 	},
 	{
-		"seed": 43,
+		"seed": 39,
 		"nick": "gilines",
 		"opponent": "zabeniks",
 		"matchType": "Выбранная пара",
 		"registered": true
 	},
 	{
-		"seed": 44,
+		"seed": 40,
 		"nick": "zabeniks",
 		"opponent": "gilines",
 		"matchType": "Выбранная пара",
 		"registered": true
 	},
 	{
-		"seed": 45,
+		"seed": 41,
 		"nick": "cheqiew",
 		"opponent": "Forkiiss",
 		"matchType": "Выбранная пара",
 		"registered": true
 	},
 	{
-		"seed": 46,
+		"seed": 42,
 		"nick": "Forkiiss",
 		"opponent": "cheqiew",
 		"matchType": "Выбранная пара",
 		"registered": true
 	},
 	{
-		"seed": 47,
+		"seed": 43,
 		"nick": "Eta_Kvarrrr",
 		"opponent": "Pahtet__",
 		"matchType": "Выбранная пара",
 		"registered": true
 	},
 	{
-		"seed": 48,
+		"seed": 44,
 		"nick": "Pahtet__",
 		"opponent": "Eta_Kvarrrr",
 		"matchType": "Выбранная пара",
 		"registered": true
 	},
 	{
-		"seed": 49,
+		"seed": 45,
 		"nick": "_Ne3",
 		"opponent": "play_Azim",
 		"matchType": "Выбранная пара",
 		"registered": true
 	},
 	{
-		"seed": 50,
+		"seed": 46,
 		"nick": "play_Azim",
 		"opponent": "_Ne3",
 		"matchType": "Выбранная пара",
 		"registered": true
 	},
 	{
-		"seed": 51,
+		"seed": 47,
 		"nick": "TwKraystall",
 		"opponent": "Derny11",
 		"matchType": "Выбранная пара",
 		"registered": true
 	},
 	{
-		"seed": 52,
+		"seed": 48,
 		"nick": "Derny11",
 		"opponent": "TwKraystall",
 		"matchType": "Выбранная пара",
 		"registered": true
 	},
 	{
-		"seed": 53,
+		"seed": 49,
 		"nick": "Sevetyan",
 		"opponent": "Fereden",
 		"matchType": "Выбранная пара",
 		"registered": true
 	},
 	{
-		"seed": 54,
+		"seed": 50,
 		"nick": "Fereden",
 		"opponent": "Sevetyan",
 		"matchType": "Выбранная пара",
 		"registered": true
 	},
 	{
-		"seed": 55,
+		"seed": 51,
 		"nick": "PATRONIOO",
 		"opponent": "Sev0n",
 		"matchType": "Выбранная пара",
 		"registered": true
 	},
 	{
-		"seed": 56,
+		"seed": 52,
 		"nick": "Sev0n",
 		"opponent": "PATRONIOO",
 		"matchType": "Выбранная пара",
 		"registered": true
 	},
 	{
-		"seed": 57,
+		"seed": 53,
 		"nick": "NoNamelessMore",
 		"opponent": "MrTobkins",
 		"matchType": "Выбранная пара",
 		"registered": true
 	},
 	{
-		"seed": 58,
+		"seed": 54,
 		"nick": "MrTobkins",
 		"opponent": "NoNamelessMore",
 		"matchType": "Выбранная пара",
 		"registered": true
 	},
 	{
-		"seed": 59,
+		"seed": 55,
 		"nick": "MineKr1stal",
 		"opponent": "SlameR_",
 		"matchType": "Выбранная пара",
 		"registered": true
 	},
 	{
-		"seed": 60,
+		"seed": 56,
 		"nick": "SlameR_",
 		"opponent": "MineKr1stal",
 		"matchType": "Выбранная пара",
 		"registered": true
 	},
 	{
-		"seed": 61,
-		"nick": "_Felex",
-		"opponent": "Mr_Uoker",
-		"matchType": "Выбранная пара",
-		"registered": true
-	},
-	{
-		"seed": 62,
-		"nick": "Mr_Uoker",
-		"opponent": "_Felex",
-		"matchType": "Выбранная пара",
-		"registered": true
-	},
-	{
-		"seed": 63,
+		"seed": 57,
 		"nick": "SH4URM3N",
 		"opponent": "WellDie_YT",
 		"matchType": "Выбранная пара",
 		"registered": true
 	},
 	{
-		"seed": 64,
+		"seed": 58,
 		"nick": "WellDie_YT",
 		"opponent": "SH4URM3N",
 		"matchType": "Выбранная пара",
 		"registered": true
 	},
 	{
+		"seed": 59,
+		"nick": "Eleius_2010",
+		"opponent": "chkeikka",
+		"matchType": "Случайный подбор",
+		"registered": true
+	},
+	{
+		"seed": 60,
+		"nick": "chkeikka",
+		"opponent": "Eleius_2010",
+		"matchType": "Случайный подбор",
+		"registered": true
+	},
+	{
+		"seed": 61,
+		"nick": "Слот 127",
+		"opponent": "Teredex",
+		"matchType": "Случайный подбор",
+		"registered": false
+	},
+	{
+		"seed": 62,
+		"nick": "Teredex",
+		"opponent": "Слот 127",
+		"matchType": "Случайный подбор",
+		"registered": true
+	},
+	{
+		"seed": 63,
+		"nick": "Слот 128",
+		"opponent": "PoLoLoDI",
+		"matchType": "Случайный подбор",
+		"registered": false
+	},
+	{
+		"seed": 64,
+		"nick": "PoLoLoDI",
+		"opponent": "Слот 128",
+		"matchType": "Случайный подбор",
+		"registered": true
+	},
+	{
 		"seed": 65,
 		"nick": "AxooKnight",
-		"opponent": "lav_art",
+		"opponent": "Coftek1773",
 		"matchType": "Случайный подбор",
 		"registered": true
 	},
 	{
 		"seed": 66,
-		"nick": "lav_art",
+		"nick": "Coftek1773",
 		"opponent": "AxooKnight",
 		"matchType": "Случайный подбор",
 		"registered": true
 	},
 	{
 		"seed": 67,
-		"nick": "Olerve1n",
-		"opponent": "lord_volkOG",
-		"matchType": "Случайный подбор",
-		"registered": true
-	},
-	{
-		"seed": 68,
-		"nick": "lord_volkOG",
-		"opponent": "Olerve1n",
-		"matchType": "Случайный подбор",
-		"registered": true
-	},
-	{
-		"seed": 69,
-		"nick": "_riment",
-		"opponent": "soniccost",
-		"matchType": "Случайный подбор",
-		"registered": true
-	},
-	{
-		"seed": 70,
-		"nick": "soniccost",
-		"opponent": "_riment",
-		"matchType": "Случайный подбор",
-		"registered": true
-	},
-	{
-		"seed": 71,
-		"nick": "Pyteshectvenik",
-		"opponent": "silentkaiser",
-		"matchType": "Случайный подбор",
-		"registered": true
-	},
-	{
-		"seed": 72,
 		"nick": "silentkaiser",
-		"opponent": "Pyteshectvenik",
-		"matchType": "Случайный подбор",
-		"registered": true
-	},
-	{
-		"seed": 73,
-		"nick": "Spear2",
-		"opponent": "flankorXD",
-		"matchType": "Случайный подбор",
-		"registered": true
-	},
-	{
-		"seed": 74,
-		"nick": "flankorXD",
-		"opponent": "Spear2",
-		"matchType": "Случайный подбор",
-		"registered": true
-	},
-	{
-		"seed": 75,
-		"nick": "Lick_Moder",
-		"opponent": "Aakariu",
-		"matchType": "Случайный подбор",
-		"registered": true
-	},
-	{
-		"seed": 76,
-		"nick": "Aakariu",
-		"opponent": "Lick_Moder",
-		"matchType": "Случайный подбор",
-		"registered": true
-	},
-	{
-		"seed": 77,
-		"nick": "lendysha1",
-		"opponent": "gribkoB",
-		"matchType": "Случайный подбор",
-		"registered": true
-	},
-	{
-		"seed": 78,
-		"nick": "gribkoB",
-		"opponent": "lendysha1",
-		"matchType": "Случайный подбор",
-		"registered": true
-	},
-	{
-		"seed": 79,
-		"nick": "Zitster",
-		"opponent": "Eleius_2010",
-		"matchType": "Случайный подбор",
-		"registered": true
-	},
-	{
-		"seed": 80,
-		"nick": "Eleius_2010",
-		"opponent": "Zitster",
-		"matchType": "Случайный подбор",
-		"registered": true
-	},
-	{
-		"seed": 81,
-		"nick": "disleksin",
-		"opponent": "Mantikorit",
-		"matchType": "Случайный подбор",
-		"registered": true
-	},
-	{
-		"seed": 82,
-		"nick": "Mantikorit",
-		"opponent": "disleksin",
-		"matchType": "Случайный подбор",
-		"registered": true
-	},
-	{
-		"seed": 83,
-		"nick": "karolparol",
-		"opponent": "Sayfers_Off",
-		"matchType": "Случайный подбор",
-		"registered": true
-	},
-	{
-		"seed": 84,
-		"nick": "Sayfers_Off",
-		"opponent": "karolparol",
-		"matchType": "Случайный подбор",
-		"registered": true
-	},
-	{
-		"seed": 85,
-		"nick": "LenSiryshka",
-		"opponent": "PoLoLoDI",
-		"matchType": "Случайный подбор",
-		"registered": true
-	},
-	{
-		"seed": 86,
-		"nick": "PoLoLoDI",
-		"opponent": "LenSiryshka",
-		"matchType": "Случайный подбор",
-		"registered": true
-	},
-	{
-		"seed": 87,
-		"nick": "Flaroq",
-		"opponent": "WenyaFox",
-		"matchType": "Случайный подбор",
-		"registered": true
-	},
-	{
-		"seed": 88,
-		"nick": "WenyaFox",
-		"opponent": "Flaroq",
-		"matchType": "Случайный подбор",
-		"registered": true
-	},
-	{
-		"seed": 89,
-		"nick": "marik3k",
-		"opponent": "ItsR0kot",
-		"matchType": "Случайный подбор",
-		"registered": true
-	},
-	{
-		"seed": 90,
-		"nick": "ItsR0kot",
-		"opponent": "marik3k",
-		"matchType": "Случайный подбор",
-		"registered": true
-	},
-	{
-		"seed": 91,
-		"nick": "WeretiKo",
-		"opponent": "MrFrogodil",
-		"matchType": "Случайный подбор",
-		"registered": true
-	},
-	{
-		"seed": 92,
-		"nick": "MrFrogodil",
-		"opponent": "WeretiKo",
-		"matchType": "Случайный подбор",
-		"registered": true
-	},
-	{
-		"seed": 93,
-		"nick": "LLI_Jl_I0_X_U",
-		"opponent": "FrogmanXD",
-		"matchType": "Случайный подбор",
-		"registered": true
-	},
-	{
-		"seed": 94,
-		"nick": "FrogmanXD",
-		"opponent": "LLI_Jl_I0_X_U",
-		"matchType": "Случайный подбор",
-		"registered": true
-	},
-	{
-		"seed": 95,
-		"nick": "UlUTeaUlU",
-		"opponent": "neAlexei4884",
-		"matchType": "Случайный подбор",
-		"registered": true
-	},
-	{
-		"seed": 96,
-		"nick": "neAlexei4884",
-		"opponent": "UlUTeaUlU",
-		"matchType": "Случайный подбор",
-		"registered": true
-	},
-	{
-		"seed": 97,
-		"nick": "0TVECHAU",
-		"opponent": "Zzopi6ames",
-		"matchType": "Случайный подбор",
-		"registered": true
-	},
-	{
-		"seed": 98,
-		"nick": "Zzopi6ames",
-		"opponent": "0TVECHAU",
-		"matchType": "Случайный подбор",
-		"registered": true
-	},
-	{
-		"seed": 99,
-		"nick": "Endercat1058",
-		"opponent": "Dipovsky_",
-		"matchType": "Случайный подбор",
-		"registered": true
-	},
-	{
-		"seed": 100,
-		"nick": "Dipovsky_",
-		"opponent": "Endercat1058",
-		"matchType": "Случайный подбор",
-		"registered": true
-	},
-	{
-		"seed": 101,
-		"nick": "Teredex",
-		"opponent": "chkeikka",
-		"matchType": "Случайный подбор",
-		"registered": true
-	},
-	{
-		"seed": 102,
-		"nick": "chkeikka",
-		"opponent": "Teredex",
-		"matchType": "Случайный подбор",
-		"registered": true
-	},
-	{
-		"seed": 103,
-		"nick": "MrWey_Flof",
-		"opponent": "Rai23visYT",
-		"matchType": "Случайный подбор",
-		"registered": true
-	},
-	{
-		"seed": 104,
-		"nick": "Rai23visYT",
-		"opponent": "MrWey_Flof",
-		"matchType": "Случайный подбор",
-		"registered": true
-	},
-	{
-		"seed": 105,
-		"nick": "SPAGICH",
-		"opponent": "_1Atropine3_",
-		"matchType": "Случайный подбор",
-		"registered": true
-	},
-	{
-		"seed": 106,
-		"nick": "_1Atropine3_",
-		"opponent": "SPAGICH",
-		"matchType": "Случайный подбор",
-		"registered": true
-	},
-	{
-		"seed": 107,
-		"nick": "Polkir",
-		"opponent": "deficiit",
-		"matchType": "Случайный подбор",
-		"registered": true
-	},
-	{
-		"seed": 108,
-		"nick": "deficiit",
-		"opponent": "Polkir",
-		"matchType": "Случайный подбор",
-		"registered": true
-	},
-	{
-		"seed": 109,
-		"nick": "Wefody",
-		"opponent": "MsChiba",
-		"matchType": "Случайный подбор",
-		"registered": true
-	},
-	{
-		"seed": 110,
-		"nick": "MsChiba",
-		"opponent": "Wefody",
-		"matchType": "Случайный подбор",
-		"registered": true
-	},
-	{
-		"seed": 111,
-		"nick": "Ravit0wo",
-		"opponent": "ExyAI",
-		"matchType": "Случайный подбор",
-		"registered": true
-	},
-	{
-		"seed": 112,
-		"nick": "ExyAI",
-		"opponent": "Ravit0wo",
-		"matchType": "Случайный подбор",
-		"registered": true
-	},
-	{
-		"seed": 113,
-		"nick": "GRIDoN_",
-		"opponent": "Nikitos_Ultra",
-		"matchType": "Случайный подбор",
-		"registered": true
-	},
-	{
-		"seed": 114,
-		"nick": "Nikitos_Ultra",
-		"opponent": "GRIDoN_",
-		"matchType": "Случайный подбор",
-		"registered": true
-	},
-	{
-		"seed": 115,
-		"nick": "DEECABRASS",
-		"opponent": "nezaderzhka",
-		"matchType": "Случайный подбор",
-		"registered": true
-	},
-	{
-		"seed": 116,
-		"nick": "nezaderzhka",
-		"opponent": "DEECABRASS",
-		"matchType": "Случайный подбор",
-		"registered": true
-	},
-	{
-		"seed": 117,
-		"nick": "miro980",
-		"opponent": "Miky1d",
-		"matchType": "Случайный подбор",
-		"registered": true
-	},
-	{
-		"seed": 118,
-		"nick": "Miky1d",
-		"opponent": "miro980",
-		"matchType": "Случайный подбор",
-		"registered": true
-	},
-	{
-		"seed": 119,
-		"nick": "TamST",
 		"opponent": "KarrimencatYt",
 		"matchType": "Случайный подбор",
 		"registered": true
 	},
 	{
-		"seed": 120,
+		"seed": 68,
 		"nick": "KarrimencatYt",
-		"opponent": "TamST",
+		"opponent": "silentkaiser",
 		"matchType": "Случайный подбор",
 		"registered": true
 	},
 	{
-		"seed": 121,
-		"nick": "Dolo2ez",
-		"opponent": "_Deflor_",
+		"seed": 69,
+		"nick": "DEECABRASS",
+		"opponent": "Pyteshectvenik",
 		"matchType": "Случайный подбор",
 		"registered": true
 	},
 	{
-		"seed": 122,
-		"nick": "_Deflor_",
-		"opponent": "Dolo2ez",
+		"seed": 70,
+		"nick": "Pyteshectvenik",
+		"opponent": "DEECABRASS",
 		"matchType": "Случайный подбор",
 		"registered": true
 	},
 	{
-		"seed": 123,
-		"nick": "Fr0ks1k",
+		"seed": 71,
+		"nick": "MeNotCloy",
+		"opponent": "LLI_Jl_I0_X_U",
+		"matchType": "Случайный подбор",
+		"registered": true
+	},
+	{
+		"seed": 72,
+		"nick": "LLI_Jl_I0_X_U",
+		"opponent": "MeNotCloy",
+		"matchType": "Случайный подбор",
+		"registered": true
+	},
+	{
+		"seed": 73,
+		"nick": "_riment",
+		"opponent": "GRIDoN_",
+		"matchType": "Случайный подбор",
+		"registered": true
+	},
+	{
+		"seed": 74,
+		"nick": "GRIDoN_",
+		"opponent": "_riment",
+		"matchType": "Случайный подбор",
+		"registered": true
+	},
+	{
+		"seed": 75,
+		"nick": "miro980",
+		"opponent": "Zitster",
+		"matchType": "Случайный подбор",
+		"registered": true
+	},
+	{
+		"seed": 76,
+		"nick": "Zitster",
+		"opponent": "miro980",
+		"matchType": "Случайный подбор",
+		"registered": true
+	},
+	{
+		"seed": 77,
+		"nick": "_1Atropine3_",
 		"opponent": "bodii17",
 		"matchType": "Случайный подбор",
 		"registered": true
 	},
 	{
-		"seed": 124,
+		"seed": 78,
 		"nick": "bodii17",
-		"opponent": "Fr0ks1k",
+		"opponent": "_1Atropine3_",
 		"matchType": "Случайный подбор",
 		"registered": true
 	},
 	{
-		"seed": 125,
-		"nick": "KypTu3aHku",
+		"seed": 79,
+		"nick": "neAlexei4884",
+		"opponent": "LenSiryshka",
+		"matchType": "Случайный подбор",
+		"registered": true
+	},
+	{
+		"seed": 80,
+		"nick": "LenSiryshka",
+		"opponent": "neAlexei4884",
+		"matchType": "Случайный подбор",
+		"registered": true
+	},
+	{
+		"seed": 81,
+		"nick": "karolparol",
+		"opponent": "Dolo2ez",
+		"matchType": "Случайный подбор",
+		"registered": true
+	},
+	{
+		"seed": 82,
+		"nick": "Dolo2ez",
+		"opponent": "karolparol",
+		"matchType": "Случайный подбор",
+		"registered": true
+	},
+	{
+		"seed": 83,
+		"nick": "ExyAI",
+		"opponent": "Endercat1058",
+		"matchType": "Случайный подбор",
+		"registered": true
+	},
+	{
+		"seed": 84,
+		"nick": "Endercat1058",
+		"opponent": "ExyAI",
+		"matchType": "Случайный подбор",
+		"registered": true
+	},
+	{
+		"seed": 85,
+		"nick": "deficiit",
+		"opponent": "_Felex",
+		"matchType": "Случайный подбор",
+		"registered": true
+	},
+	{
+		"seed": 86,
+		"nick": "_Felex",
+		"opponent": "deficiit",
+		"matchType": "Случайный подбор",
+		"registered": true
+	},
+	{
+		"seed": 87,
+		"nick": "gribkoB",
 		"opponent": "milxxzz",
 		"matchType": "Случайный подбор",
 		"registered": true
 	},
 	{
-		"seed": 126,
+		"seed": 88,
 		"nick": "milxxzz",
-		"opponent": "KypTu3aHku",
+		"opponent": "gribkoB",
 		"matchType": "Случайный подбор",
 		"registered": true
 	},
 	{
-		"seed": 127,
+		"seed": 89,
+		"nick": "_Deflor_",
+		"opponent": "UlUTeaUlU",
+		"matchType": "Случайный подбор",
+		"registered": true
+	},
+	{
+		"seed": 90,
+		"nick": "UlUTeaUlU",
+		"opponent": "_Deflor_",
+		"matchType": "Случайный подбор",
+		"registered": true
+	},
+	{
+		"seed": 91,
 		"nick": "Koshee_",
+		"opponent": "Lick_Moder",
+		"matchType": "Случайный подбор",
+		"registered": true
+	},
+	{
+		"seed": 92,
+		"nick": "Lick_Moder",
+		"opponent": "Koshee_",
+		"matchType": "Случайный подбор",
+		"registered": true
+	},
+	{
+		"seed": 93,
+		"nick": "Olerve1n",
+		"opponent": "n1rteck",
+		"matchType": "Случайный подбор",
+		"registered": true
+	},
+	{
+		"seed": 94,
+		"nick": "n1rteck",
+		"opponent": "Olerve1n",
+		"matchType": "Случайный подбор",
+		"registered": true
+	},
+	{
+		"seed": 95,
+		"nick": "TamST",
+		"opponent": "ItsR0kot",
+		"matchType": "Случайный подбор",
+		"registered": true
+	},
+	{
+		"seed": 96,
+		"nick": "ItsR0kot",
+		"opponent": "TamST",
+		"matchType": "Случайный подбор",
+		"registered": true
+	},
+	{
+		"seed": 97,
+		"nick": "UVV0",
+		"opponent": "Flaroq",
+		"matchType": "Случайный подбор",
+		"registered": true
+	},
+	{
+		"seed": 98,
+		"nick": "Flaroq",
+		"opponent": "UVV0",
+		"matchType": "Случайный подбор",
+		"registered": true
+	},
+	{
+		"seed": 99,
+		"nick": "PuFfpuFFchan",
+		"opponent": "MrWey_Flof",
+		"matchType": "Случайный подбор",
+		"registered": true
+	},
+	{
+		"seed": 100,
+		"nick": "MrWey_Flof",
 		"opponent": "PuFfpuFFchan",
 		"matchType": "Случайный подбор",
 		"registered": true
 	},
 	{
+		"seed": 101,
+		"nick": "Ravit0wo",
+		"opponent": "WeretiKo",
+		"matchType": "Случайный подбор",
+		"registered": true
+	},
+	{
+		"seed": 102,
+		"nick": "WeretiKo",
+		"opponent": "Ravit0wo",
+		"matchType": "Случайный подбор",
+		"registered": true
+	},
+	{
+		"seed": 103,
+		"nick": "Wefody",
+		"opponent": "WenyaFox",
+		"matchType": "Случайный подбор",
+		"registered": true
+	},
+	{
+		"seed": 104,
+		"nick": "WenyaFox",
+		"opponent": "Wefody",
+		"matchType": "Случайный подбор",
+		"registered": true
+	},
+	{
+		"seed": 105,
+		"nick": "lord_volkOG",
+		"opponent": "Mantikorit",
+		"matchType": "Случайный подбор",
+		"registered": true
+	},
+	{
+		"seed": 106,
+		"nick": "Mantikorit",
+		"opponent": "lord_volkOG",
+		"matchType": "Случайный подбор",
+		"registered": true
+	},
+	{
+		"seed": 107,
+		"nick": "MrFrogodil",
+		"opponent": "KypTu3aHku",
+		"matchType": "Случайный подбор",
+		"registered": true
+	},
+	{
+		"seed": 108,
+		"nick": "KypTu3aHku",
+		"opponent": "MrFrogodil",
+		"matchType": "Случайный подбор",
+		"registered": true
+	},
+	{
+		"seed": 109,
+		"nick": "0TVECHAU",
+		"opponent": "Rai23visYT",
+		"matchType": "Случайный подбор",
+		"registered": true
+	},
+	{
+		"seed": 110,
+		"nick": "Rai23visYT",
+		"opponent": "0TVECHAU",
+		"matchType": "Случайный подбор",
+		"registered": true
+	},
+	{
+		"seed": 111,
+		"nick": "FrogmanXD",
+		"opponent": "SPAGICH",
+		"matchType": "Случайный подбор",
+		"registered": true
+	},
+	{
+		"seed": 112,
+		"nick": "SPAGICH",
+		"opponent": "FrogmanXD",
+		"matchType": "Случайный подбор",
+		"registered": true
+	},
+	{
+		"seed": 113,
+		"nick": "Polkir",
+		"opponent": "Aakariu",
+		"matchType": "Случайный подбор",
+		"registered": true
+	},
+	{
+		"seed": 114,
+		"nick": "Aakariu",
+		"opponent": "Polkir",
+		"matchType": "Случайный подбор",
+		"registered": true
+	},
+	{
+		"seed": 115,
+		"nick": "Sayfers_Off",
+		"opponent": "MsChiba",
+		"matchType": "Случайный подбор",
+		"registered": true
+	},
+	{
+		"seed": 116,
+		"nick": "MsChiba",
+		"opponent": "Sayfers_Off",
+		"matchType": "Случайный подбор",
+		"registered": true
+	},
+	{
+		"seed": 117,
+		"nick": "Nikitos_Ultra",
+		"opponent": "MeyerHold",
+		"matchType": "Случайный подбор",
+		"registered": true
+	},
+	{
+		"seed": 118,
+		"nick": "MeyerHold",
+		"opponent": "Nikitos_Ultra",
+		"matchType": "Случайный подбор",
+		"registered": true
+	},
+	{
+		"seed": 119,
+		"nick": "Fr0ks1k",
+		"opponent": "Miky1d",
+		"matchType": "Случайный подбор",
+		"registered": true
+	},
+	{
+		"seed": 120,
+		"nick": "Miky1d",
+		"opponent": "Fr0ks1k",
+		"matchType": "Случайный подбор",
+		"registered": true
+	},
+	{
+		"seed": 121,
+		"nick": "Zzopi6ames",
+		"opponent": "marik3k",
+		"matchType": "Случайный подбор",
+		"registered": true
+	},
+	{
+		"seed": 122,
+		"nick": "marik3k",
+		"opponent": "Zzopi6ames",
+		"matchType": "Случайный подбор",
+		"registered": true
+	},
+	{
+		"seed": 123,
+		"nick": "disleksin",
+		"opponent": "nezaderzhka",
+		"matchType": "Случайный подбор",
+		"registered": true
+	},
+	{
+		"seed": 124,
+		"nick": "nezaderzhka",
+		"opponent": "disleksin",
+		"matchType": "Случайный подбор",
+		"registered": true
+	},
+	{
+		"seed": 125,
+		"nick": "lendysha1",
+		"opponent": "lav_art",
+		"matchType": "Случайный подбор",
+		"registered": true
+	},
+	{
+		"seed": 126,
+		"nick": "lav_art",
+		"opponent": "lendysha1",
+		"matchType": "Случайный подбор",
+		"registered": true
+	},
+	{
+		"seed": 127,
+		"nick": "Dipovsky_",
+		"opponent": "soniccost",
+		"matchType": "Случайный подбор",
+		"registered": true
+	},
+	{
 		"seed": 128,
-		"nick": "PuFfpuFFchan",
-		"opponent": "Koshee_",
+		"nick": "soniccost",
+		"opponent": "Dipovsky_",
 		"matchType": "Случайный подбор",
 		"registered": true
 	}
@@ -904,7 +904,10 @@
 	window.TOURNAMENT_ROSTER = TOURNAMENT_ROSTER;
 
 	window.getPlayerAvatarUrl = function (nick, size) {
-		if (!nick) return '';
-		return '/Bingo-Site-/assets/avatars/' + encodeURIComponent(nick) + '.png';
+		size = size || 32;
+		if (!nick || nick.indexOf('Слот') === 0 || nick.indexOf('Slot') === 0) {
+			return 'https://mc-heads.net/avatar/Steve/' + size;
+		}
+		return 'https://mc-heads.net/avatar/' + encodeURIComponent(nick) + '/' + size;
 	};
 })();
