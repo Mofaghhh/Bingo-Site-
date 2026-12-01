@@ -817,7 +817,7 @@
 	},
 	{
 		"seed": 117,
-		"nick": "Coftek1773",
+		"nick": "Miky1d",
 		"opponent": "MagmustX",
 		"matchType": "Случайный подбор",
 		"registered": true
@@ -825,20 +825,20 @@
 	{
 		"seed": 118,
 		"nick": "MagmustX",
-		"opponent": "Coftek1773",
+		"opponent": "Miky1d",
 		"matchType": "Случайный подбор",
 		"registered": true
 	},
 	{
 		"seed": 119,
 		"nick": "Fr0ks1k",
-		"opponent": "Miky1d",
+		"opponent": "Coftek1773",
 		"matchType": "Случайный подбор",
 		"registered": true
 	},
 	{
 		"seed": 120,
-		"nick": "Miky1d",
+		"nick": "Coftek1773",
 		"opponent": "Fr0ks1k",
 		"matchType": "Случайный подбор",
 		"registered": true
