@@ -20,13 +20,13 @@
 	{
 		"seed": 3,
 		"nick": "localchef228",
-		"opponent": "CherryTigggo",
+		"opponent": "_keral_black_",
 		"matchType": "Выбранная пара",
 		"registered": true
 	},
 	{
 		"seed": 4,
-		"nick": "CherryTigggo",
+		"nick": "_keral_black_",
 		"opponent": "localchef228",
 		"matchType": "Выбранная пара",
 		"registered": true
@@ -454,13 +454,13 @@
 	{
 		"seed": 65,
 		"nick": "AxooKnight",
-		"opponent": "Coftek1773",
+		"opponent": "Nikitos_Ultra",
 		"matchType": "Случайный подбор",
 		"registered": true
 	},
 	{
 		"seed": 66,
-		"nick": "Coftek1773",
+		"nick": "Nikitos_Ultra",
 		"opponent": "AxooKnight",
 		"matchType": "Случайный подбор",
 		"registered": true
@@ -817,15 +817,15 @@
 	},
 	{
 		"seed": 117,
-		"nick": "Nikitos_Ultra",
-		"opponent": "MeyerHold",
+		"nick": "Coftek1773",
+		"opponent": "MagmustX",
 		"matchType": "Случайный подбор",
 		"registered": true
 	},
 	{
 		"seed": 118,
-		"nick": "MeyerHold",
-		"opponent": "Nikitos_Ultra",
+		"nick": "MagmustX",
+		"opponent": "Coftek1773",
 		"matchType": "Случайный подбор",
 		"registered": true
 	},

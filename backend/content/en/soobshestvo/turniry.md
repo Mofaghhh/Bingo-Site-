@@ -14,13 +14,13 @@ Competitions in Bingo Ranked are divided into two brackets:
 
 #### 1. Content Creator Tournament
 * **Target Audience:** Twitch and YouTube streamers, video creators.
-* **Bracket:** 256 players, 1v1 elimination.
-* **Prize Pool:** 20,000 RUB and exclusive medals.
+* **Bracket:** 128 players, 1v1 elimination.
+* **Prize Pool:** ???
 
 #### 2. Community Tournament
 * **Target Audience:** All registered players from Copper to Netherite tiers.
-* **Bracket:** 256 players, 1v1 elimination.
-* **Format:** Open participation (no prize pool or medals).
+* **Bracket:** 128 players, 1v1 elimination.
+* **Prize Pool:** ???
 
 ---
 
