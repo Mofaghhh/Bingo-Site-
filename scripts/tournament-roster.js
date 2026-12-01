@@ -907,6 +907,6 @@
 		if (!nick || nick.indexOf('Слот') === 0 || nick.indexOf('Slot') === 0) {
 			return '/Bingo-Site-/assets/avatars/Steve.png';
 		}
-		return '/Bingo-Site-/assets/avatars/' + encodeURIComponent(nick) + '.png';
+		return '/Bingo-Site-/assets/avatars/' + encodeURIComponent(nick) + '.png?v=20261201d';
 	};
 })();
