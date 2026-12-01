@@ -347,12 +347,15 @@
 					avatar.setAttribute('y', y - 10);
 					avatar.setAttribute('width', 20);
 					avatar.setAttribute('height', 20);
-					var avUrl = window.getPlayerAvatarUrl ? window.getPlayerAvatarUrl(player.nick, 24) : 'assets/avatars/' + encodeURIComponent(player.nick) + '.png';
+					var avUrl = window.getPlayerAvatarUrl ? window.getPlayerAvatarUrl(player.nick, 24) : '/Bingo-Site-/assets/avatars/' + encodeURIComponent(player.nick) + '.png';
+					avatar.setAttribute('data-nick', player.nick);
 					avatar.setAttribute('href', avUrl);
 					avatar.setAttributeNS('http://www.w3.org/1999/xlink', 'xlink:href', avUrl);
 					avatar.setAttribute('class', 'bracket-slot-avatar');
 					avatar.addEventListener('error', function () {
-						var nick = encodeURIComponent(player.nick);
+						var rawNick = this.getAttribute('data-nick') || '';
+						if (!rawNick) return;
+						var nick = encodeURIComponent(rawNick);
 						var cur = this.getAttribute('href') || '';
 						if (cur.indexOf('assets/avatars') !== -1) {
 							var fb1 = 'https://crafthead.net/helm/' + nick + '/24';

@@ -904,10 +904,9 @@
 	window.TOURNAMENT_ROSTER = TOURNAMENT_ROSTER;
 
 	window.getPlayerAvatarUrl = function (nick, size) {
-		size = size || 32;
 		if (!nick || nick.indexOf('Слот') === 0 || nick.indexOf('Slot') === 0) {
-			return 'https://mc-heads.net/avatar/Steve/' + size;
+			return '/Bingo-Site-/assets/avatars/Steve.png';
 		}
-		return 'https://mc-heads.net/avatar/' + encodeURIComponent(nick) + '/' + size;
+		return '/Bingo-Site-/assets/avatars/' + encodeURIComponent(nick) + '.png';
 	};
 })();
