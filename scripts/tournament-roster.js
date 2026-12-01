@@ -566,13 +566,13 @@
 	{
 		"seed": 81,
 		"nick": "karolparol",
-		"opponent": "Dolo2ez",
+		"opponent": "WaaatTTTerSoOoN",
 		"matchType": "Случайный подбор",
 		"registered": true
 	},
 	{
 		"seed": 82,
-		"nick": "Dolo2ez",
+		"nick": "WaaatTTTerSoOoN",
 		"opponent": "karolparol",
 		"matchType": "Случайный подбор",
 		"registered": true
