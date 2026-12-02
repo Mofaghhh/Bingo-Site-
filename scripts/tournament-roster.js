@@ -907,6 +907,9 @@
 	window.TOURNAMENT_RESULTS = {
 		"1_0": "_Klim4ek_",
 		"1_7": "SA1L_DX",
+		"1_13": "n1rteck",
+		"1_27": "SlameR_",
+		"1_33": "GRIDoN_",
 		"1_38": "_1Atropine3_",
 		"1_43": "deficiit",
 		"1_57": "MsChiba"
