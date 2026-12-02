@@ -426,13 +426,13 @@
 	{
 		"seed": 61,
 		"nick": "Spear2",
-		"opponent": "Teredex",
+		"opponent": "Itz_tTiCh_Ezz",
 		"matchType": "Случайный подбор",
 		"registered": true
 	},
 	{
 		"seed": 62,
-		"nick": "Teredex",
+		"nick": "Itz_tTiCh_Ezz",
 		"opponent": "Spear2",
 		"matchType": "Случайный подбор",
 		"registered": true
@@ -481,7 +481,7 @@
 	},
 	{
 		"seed": 69,
-		"nick": "Itz_tTiCh_Ezz",
+		"nick": "Coftek1773",
 		"opponent": "Слот 126",
 		"matchType": "Случайный подбор",
 		"registered": true
@@ -489,7 +489,7 @@
 	{
 		"seed": 70,
 		"nick": "Слот 126",
-		"opponent": "Itz_tTiCh_Ezz",
+		"opponent": "Coftek1773",
 		"matchType": "Случайный подбор",
 		"registered": false
 	},
@@ -832,13 +832,13 @@
 	{
 		"seed": 119,
 		"nick": "Fr0ks1k",
-		"opponent": "Coftek1773",
+		"opponent": "Teredex",
 		"matchType": "Случайный подбор",
 		"registered": true
 	},
 	{
 		"seed": 120,
-		"nick": "Coftek1773",
+		"nick": "Teredex",
 		"opponent": "Fr0ks1k",
 		"matchType": "Случайный подбор",
 		"registered": true
@@ -907,6 +907,6 @@
 		if (!nick || nick.indexOf('Слот') === 0 || nick.indexOf('Slot') === 0) {
 			return '/Bingo-Site-/assets/avatars/Steve.png';
 		}
-		return '/Bingo-Site-/assets/avatars/' + encodeURIComponent(nick) + '.png?v=20261202c';
+		return '/Bingo-Site-/assets/avatars/' + encodeURIComponent(nick) + '.png?v=20261202e';
 	};
 })();
