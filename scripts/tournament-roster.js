@@ -482,16 +482,16 @@
 	{
 		"seed": 69,
 		"nick": "Coftek1773",
-		"opponent": "Слот 126",
+		"opponent": "fuflik333",
 		"matchType": "Случайный подбор",
 		"registered": true
 	},
 	{
 		"seed": 70,
-		"nick": "Слот 126",
+		"nick": "fuflik333",
 		"opponent": "Coftek1773",
 		"matchType": "Случайный подбор",
-		"registered": false
+		"registered": true
 	},
 	{
 		"seed": 71,
