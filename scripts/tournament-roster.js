@@ -1,7 +1,7 @@
 (function () {
 	'use strict';
 
-	// Official Tournament Roster (126 Registered Players, 29 Chosen Pairs, 2 Open Slots)
+	// Official Tournament Roster (126 Registered Players, 30 Chosen Pairs, 2 Open Slots)
 	var TOURNAMENT_ROSTER = [
 	{
 		"seed": 1,
@@ -411,16 +411,16 @@
 	},
 	{
 		"seed": 59,
-		"nick": "Eleius_2010",
-		"opponent": "chkeikka",
-		"matchType": "Случайный подбор",
+		"nick": "_Felex",
+		"opponent": "PuFfpuFFchan",
+		"matchType": "Выбранная пара",
 		"registered": true
 	},
 	{
 		"seed": 60,
-		"nick": "chkeikka",
-		"opponent": "Eleius_2010",
-		"matchType": "Случайный подбор",
+		"nick": "PuFfpuFFchan",
+		"opponent": "_Felex",
+		"matchType": "Выбранная пара",
 		"registered": true
 	},
 	{
@@ -594,28 +594,28 @@
 	{
 		"seed": 85,
 		"nick": "deficiit",
-		"opponent": "_Felex",
+		"opponent": "gribkoB",
 		"matchType": "Случайный подбор",
 		"registered": true
 	},
 	{
 		"seed": 86,
-		"nick": "_Felex",
+		"nick": "gribkoB",
 		"opponent": "deficiit",
 		"matchType": "Случайный подбор",
 		"registered": true
 	},
 	{
 		"seed": 87,
-		"nick": "gribkoB",
-		"opponent": "milxxzz",
+		"nick": "Eleius_2010",
+		"opponent": "chkeikka",
 		"matchType": "Случайный подбор",
 		"registered": true
 	},
 	{
 		"seed": 88,
-		"nick": "milxxzz",
-		"opponent": "gribkoB",
+		"nick": "chkeikka",
+		"opponent": "Eleius_2010",
 		"matchType": "Случайный подбор",
 		"registered": true
 	},
@@ -691,7 +691,7 @@
 	},
 	{
 		"seed": 99,
-		"nick": "PuFfpuFFchan",
+		"nick": "Kraev",
 		"opponent": "MrWey_Flof",
 		"matchType": "Случайный подбор",
 		"registered": true
@@ -699,7 +699,7 @@
 	{
 		"seed": 100,
 		"nick": "MrWey_Flof",
-		"opponent": "PuFfpuFFchan",
+		"opponent": "Kraev",
 		"matchType": "Случайный подбор",
 		"registered": true
 	},
@@ -907,6 +907,6 @@
 		if (!nick || nick.indexOf('Слот') === 0 || nick.indexOf('Slot') === 0) {
 			return '/Bingo-Site-/assets/avatars/Steve.png';
 		}
-		return '/Bingo-Site-/assets/avatars/' + encodeURIComponent(nick) + '.png?v=20261202';
+		return '/Bingo-Site-/assets/avatars/' + encodeURIComponent(nick) + '.png?v=20261202b';
 	};
 })();
