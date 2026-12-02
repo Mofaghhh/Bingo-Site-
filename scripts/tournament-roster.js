@@ -908,7 +908,8 @@
 		"1_0": "_Klim4ek_",
 		"1_7": "SA1L_DX",
 		"1_38": "_1Atropine3_",
-		"1_43": "deficiit"
+		"1_43": "deficiit",
+		"1_57": "MsChiba"
 	};
 
 	window.getPlayerAvatarUrl = function (nick, size) {
