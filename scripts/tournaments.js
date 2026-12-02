@@ -93,18 +93,25 @@
 	function getSlotPlayer(modeKey, colIndex, rowIndex) {
 		if (!window.TOURNAMENT_ROSTER) return null;
 		var roster = window.TOURNAMENT_ROSTER;
-		if (colIndex !== 0) return null;
 
-		if (modeKey === 'finals') {
+		if (colIndex === 0) {
+			if (modeKey === 'finals') {
+				return null;
+			} else if (modeKey === 'pool1') {
+				return roster[rowIndex] || null;
+			} else if (modeKey === 'pool2') {
+				return roster[64 + rowIndex] || null;
+			} else if (modeKey === 'all') {
+				return roster[rowIndex] || null;
+			}
 			return null;
-		} else if (modeKey === 'pool1') {
-			return roster[rowIndex] || null;
-		} else if (modeKey === 'pool2') {
-			return roster[64 + rowIndex] || null;
-		} else if (modeKey === 'all') {
-			return roster[rowIndex] || null;
 		}
-		return null;
+
+		if (modeKey === 'finals' || !window.TOURNAMENT_RESULTS) return null;
+		var offset = (modeKey === 'pool2') ? (64 >> colIndex) : 0;
+		var nick = window.TOURNAMENT_RESULTS[colIndex + '_' + (offset + rowIndex)];
+		if (!nick) return null;
+		return roster.find(function (p) { return p.nick === nick; }) || { nick: nick, registered: true, seed: 0 };
 	}
 
 	var currentModeKey = 'finals';

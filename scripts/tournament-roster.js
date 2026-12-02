@@ -903,6 +903,14 @@
 
 	window.TOURNAMENT_ROSTER = TOURNAMENT_ROSTER;
 
+	// Match winners advancing to Round 2+ (key: "colIndex_globalRowIndex")
+	window.TOURNAMENT_RESULTS = {
+		"1_0": "_Klim4ek_",
+		"1_7": "SA1L_DX",
+		"1_38": "_1Atropine3_",
+		"1_43": "deficiit"
+	};
+
 	window.getPlayerAvatarUrl = function (nick, size) {
 		if (!nick || nick.indexOf('Слот') === 0 || nick.indexOf('Slot') === 0) {
 			return '/Bingo-Site-/assets/avatars/Steve.png';
