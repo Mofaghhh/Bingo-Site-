@@ -96,7 +96,7 @@
 		if (colIndex !== 0) return null;
 
 		if (modeKey === 'finals') {
-			return roster[rowIndex] || null;
+			return null;
 		} else if (modeKey === 'pool1') {
 			return roster[rowIndex] || null;
 		} else if (modeKey === 'pool2') {
