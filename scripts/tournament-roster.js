@@ -1,7 +1,7 @@
 (function () {
 	'use strict';
 
-	// Official Tournament Roster (126 Registered Players, 30 Chosen Pairs, 2 Open Slots)
+	// Official Tournament Roster (125 Registered Players, 30 Chosen Pairs, 3 Open Slots)
 	var TOURNAMENT_ROSTER = [
 	{
 		"seed": 1,
@@ -188,13 +188,13 @@
 	{
 		"seed": 27,
 		"nick": "n1rteck",
-		"opponent": "ArtMine_",
+		"opponent": "Pyteshectvenik",
 		"matchType": "Выбранная пара",
 		"registered": true
 	},
 	{
 		"seed": 28,
-		"nick": "ArtMine_",
+		"nick": "Pyteshectvenik",
 		"opponent": "n1rteck",
 		"matchType": "Выбранная пара",
 		"registered": true
@@ -411,16 +411,16 @@
 	},
 	{
 		"seed": 59,
-		"nick": "_Felex",
-		"opponent": "PuFfpuFFchan",
-		"matchType": "Выбранная пара",
+		"nick": "Eleius_2010",
+		"opponent": "chkeikka",
+		"matchType": "Случайный подбор",
 		"registered": true
 	},
 	{
 		"seed": 60,
-		"nick": "PuFfpuFFchan",
-		"opponent": "_Felex",
-		"matchType": "Выбранная пара",
+		"nick": "chkeikka",
+		"opponent": "Eleius_2010",
+		"matchType": "Случайный подбор",
 		"registered": true
 	},
 	{
@@ -481,17 +481,17 @@
 	},
 	{
 		"seed": 69,
-		"nick": "DEECABRASS",
-		"opponent": "Pyteshectvenik",
+		"nick": "Itz_tTiCh_Ezz",
+		"opponent": "Слот 126",
 		"matchType": "Случайный подбор",
 		"registered": true
 	},
 	{
 		"seed": 70,
-		"nick": "Pyteshectvenik",
-		"opponent": "DEECABRASS",
+		"nick": "Слот 126",
+		"opponent": "Itz_tTiCh_Ezz",
 		"matchType": "Случайный подбор",
-		"registered": true
+		"registered": false
 	},
 	{
 		"seed": 71,
@@ -509,17 +509,17 @@
 	},
 	{
 		"seed": 73,
-		"nick": "Dipovsky_",
-		"opponent": "soniccost",
+		"nick": "Слот 127",
+		"opponent": "Слот 128",
 		"matchType": "Случайный подбор",
-		"registered": true
+		"registered": false
 	},
 	{
 		"seed": 74,
-		"nick": "soniccost",
-		"opponent": "Dipovsky_",
+		"nick": "Слот 128",
+		"opponent": "Слот 127",
 		"matchType": "Случайный подбор",
-		"registered": true
+		"registered": false
 	},
 	{
 		"seed": 75,
@@ -593,29 +593,29 @@
 	},
 	{
 		"seed": 85,
+		"nick": "_Felex",
+		"opponent": "PuFfpuFFchan",
+		"matchType": "Выбранная пара",
+		"registered": true
+	},
+	{
+		"seed": 86,
+		"nick": "PuFfpuFFchan",
+		"opponent": "_Felex",
+		"matchType": "Выбранная пара",
+		"registered": true
+	},
+	{
+		"seed": 87,
 		"nick": "deficiit",
 		"opponent": "gribkoB",
 		"matchType": "Случайный подбор",
 		"registered": true
 	},
 	{
-		"seed": 86,
+		"seed": 88,
 		"nick": "gribkoB",
 		"opponent": "deficiit",
-		"matchType": "Случайный подбор",
-		"registered": true
-	},
-	{
-		"seed": 87,
-		"nick": "Eleius_2010",
-		"opponent": "chkeikka",
-		"matchType": "Случайный подбор",
-		"registered": true
-	},
-	{
-		"seed": 88,
-		"nick": "chkeikka",
-		"opponent": "Eleius_2010",
 		"matchType": "Случайный подбор",
 		"registered": true
 	},
@@ -650,13 +650,13 @@
 	{
 		"seed": 93,
 		"nick": "Olerve1n",
-		"opponent": "Itz_tTiCh_Ezz",
+		"opponent": "ArtMine_",
 		"matchType": "Случайный подбор",
 		"registered": true
 	},
 	{
 		"seed": 94,
-		"nick": "Itz_tTiCh_Ezz",
+		"nick": "ArtMine_",
 		"opponent": "Olerve1n",
 		"matchType": "Случайный подбор",
 		"registered": true
@@ -887,17 +887,17 @@
 	},
 	{
 		"seed": 127,
-		"nick": "Слот 127",
-		"opponent": "Слот 128",
+		"nick": "Dipovsky_",
+		"opponent": "soniccost",
 		"matchType": "Случайный подбор",
-		"registered": false
+		"registered": true
 	},
 	{
 		"seed": 128,
-		"nick": "Слот 128",
-		"opponent": "Слот 127",
+		"nick": "soniccost",
+		"opponent": "Dipovsky_",
 		"matchType": "Случайный подбор",
-		"registered": false
+		"registered": true
 	}
 ];
 
@@ -907,6 +907,6 @@
 		if (!nick || nick.indexOf('Слот') === 0 || nick.indexOf('Slot') === 0) {
 			return '/Bingo-Site-/assets/avatars/Steve.png';
 		}
-		return '/Bingo-Site-/assets/avatars/' + encodeURIComponent(nick) + '.png?v=20261202b';
+		return '/Bingo-Site-/assets/avatars/' + encodeURIComponent(nick) + '.png?v=20261202c';
 	};
 })();
