@@ -1,7 +1,7 @@
 (function () {
 	'use strict';
 
-	// Official Tournament Roster (128 Registered Players, 29 Chosen Pairs, 0 Open Slots)
+	// Official Tournament Roster (126 Registered Players, 29 Chosen Pairs, 2 Open Slots)
 	var TOURNAMENT_ROSTER = [
 	{
 		"seed": 1,
@@ -187,7 +187,7 @@
 	},
 	{
 		"seed": 27,
-		"nick": "Itz_tTiCh_Ezz",
+		"nick": "n1rteck",
 		"opponent": "ArtMine_",
 		"matchType": "Выбранная пара",
 		"registered": true
@@ -195,7 +195,7 @@
 	{
 		"seed": 28,
 		"nick": "ArtMine_",
-		"opponent": "Itz_tTiCh_Ezz",
+		"opponent": "n1rteck",
 		"matchType": "Выбранная пара",
 		"registered": true
 	},
@@ -468,13 +468,13 @@
 	{
 		"seed": 67,
 		"nick": "silentkaiser",
-		"opponent": "KarrimencatYt",
+		"opponent": "GRIDoN_",
 		"matchType": "Случайный подбор",
 		"registered": true
 	},
 	{
 		"seed": 68,
-		"nick": "KarrimencatYt",
+		"nick": "GRIDoN_",
 		"opponent": "silentkaiser",
 		"matchType": "Случайный подбор",
 		"registered": true
@@ -509,15 +509,15 @@
 	},
 	{
 		"seed": 73,
-		"nick": "_riment",
-		"opponent": "GRIDoN_",
+		"nick": "Dipovsky_",
+		"opponent": "soniccost",
 		"matchType": "Случайный подбор",
 		"registered": true
 	},
 	{
 		"seed": 74,
-		"nick": "GRIDoN_",
-		"opponent": "_riment",
+		"nick": "soniccost",
+		"opponent": "Dipovsky_",
 		"matchType": "Случайный подбор",
 		"registered": true
 	},
@@ -650,13 +650,13 @@
 	{
 		"seed": 93,
 		"nick": "Olerve1n",
-		"opponent": "n1rteck",
+		"opponent": "Itz_tTiCh_Ezz",
 		"matchType": "Случайный подбор",
 		"registered": true
 	},
 	{
 		"seed": 94,
-		"nick": "n1rteck",
+		"nick": "Itz_tTiCh_Ezz",
 		"opponent": "Olerve1n",
 		"matchType": "Случайный подбор",
 		"registered": true
@@ -887,17 +887,17 @@
 	},
 	{
 		"seed": 127,
-		"nick": "Dipovsky_",
-		"opponent": "soniccost",
+		"nick": "Слот 127",
+		"opponent": "Слот 128",
 		"matchType": "Случайный подбор",
-		"registered": true
+		"registered": false
 	},
 	{
 		"seed": 128,
-		"nick": "soniccost",
-		"opponent": "Dipovsky_",
+		"nick": "Слот 128",
+		"opponent": "Слот 127",
 		"matchType": "Случайный подбор",
-		"registered": true
+		"registered": false
 	}
 ];
 
@@ -907,6 +907,6 @@
 		if (!nick || nick.indexOf('Слот') === 0 || nick.indexOf('Slot') === 0) {
 			return '/Bingo-Site-/assets/avatars/Steve.png';
 		}
-		return '/Bingo-Site-/assets/avatars/' + encodeURIComponent(nick) + '.png?v=20261201d';
+		return '/Bingo-Site-/assets/avatars/' + encodeURIComponent(nick) + '.png?v=20261202';
 	};
 })();

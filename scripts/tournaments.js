@@ -845,6 +845,7 @@
 
 			var roster = window.TOURNAMENT_ROSTER || [];
 			var matches = roster.filter(function (p) {
+				if (!p.registered) return false;
 				var nickMatch = p.nick && p.nick.toLowerCase().indexOf(q) !== -1;
 				var oppMatch = p.opponent && p.opponent.toLowerCase().indexOf(q) !== -1;
 				return nickMatch || oppMatch;
