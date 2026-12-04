@@ -907,6 +907,7 @@
 	window.TOURNAMENT_RESULTS = {
 		"1_0": "_Klim4ek_",
 		"1_7": "SA1L_DX",
+		"1_12": "mirilop_",
 		"1_13": "n1rteck",
 		"1_18": "Ifritik",
 		"1_24": "Fereden",
@@ -914,10 +915,13 @@
 		"1_30": "Spear2",
 		"1_33": "GRIDoN_",
 		"1_38": "_1Atropine3_",
+		"1_40": "karolparol",
 		"1_43": "deficiit",
 		"1_44": "UlUTeaUlU",
 		"1_45": "Koshee_",
 		"1_46": "ArtMine_",
+		"1_52": "lord_volkOG",
+		"1_54": "Rai23visYT",
 		"1_57": "MsChiba"
 	};
 
