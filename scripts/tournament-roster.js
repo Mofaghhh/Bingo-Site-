@@ -495,7 +495,7 @@
 	},
 	{
 		"seed": 71,
-		"nick": "MeNotCloy",
+		"nick": "Aznorak",
 		"opponent": "LLI_Jl_I0_X_U",
 		"matchType": "Случайный подбор",
 		"registered": true
@@ -503,7 +503,7 @@
 	{
 		"seed": 72,
 		"nick": "LLI_Jl_I0_X_U",
-		"opponent": "MeNotCloy",
+		"opponent": "Aznorak",
 		"matchType": "Случайный подбор",
 		"registered": true
 	},
