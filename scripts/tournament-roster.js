@@ -552,13 +552,13 @@
 	{
 		"seed": 79,
 		"nick": "neAlexei4884",
-		"opponent": "LenSiryshka",
+		"opponent": "Kiddy_12",
 		"matchType": "Случайный подбор",
 		"registered": true
 	},
 	{
 		"seed": 80,
-		"nick": "LenSiryshka",
+		"nick": "Kiddy_12",
 		"opponent": "neAlexei4884",
 		"matchType": "Случайный подбор",
 		"registered": true
