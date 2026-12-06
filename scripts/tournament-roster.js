@@ -706,13 +706,13 @@
 	{
 		"seed": 101,
 		"nick": "Ravit0wo",
-		"opponent": "WeretiKo",
+		"opponent": "___Dist___",
 		"matchType": "Случайный подбор",
 		"registered": true
 	},
 	{
 		"seed": 102,
-		"nick": "WeretiKo",
+		"nick": "___Dist___",
 		"opponent": "Ravit0wo",
 		"matchType": "Случайный подбор",
 		"registered": true
@@ -909,6 +909,7 @@
 		"1_7": "SA1L_DX",
 		"1_12": "mirilop_",
 		"1_13": "n1rteck",
+		"1_16": "LfyZ_",
 		"1_18": "Ifritik",
 		"1_24": "Fereden",
 		"1_27": "SlameR_",
@@ -916,13 +917,17 @@
 		"1_33": "GRIDoN_",
 		"1_38": "_1Atropine3_",
 		"1_40": "karolparol",
+		"1_41": "Endercat1058",
 		"1_43": "deficiit",
 		"1_44": "UlUTeaUlU",
 		"1_45": "Koshee_",
 		"1_46": "ArtMine_",
+		"1_50": "___Dist___",
 		"1_52": "lord_volkOG",
 		"1_54": "Rai23visYT",
-		"1_57": "MsChiba"
+		"1_57": "MsChiba",
+		"1_58": "MagmustX",
+		"1_61": "nezaderzhka"
 	};
 
 	window.getPlayerAvatarUrl = function (nick, size) {
