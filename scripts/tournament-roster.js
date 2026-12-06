@@ -906,11 +906,16 @@
 	// Match winners advancing to Round 2+ (key: "colIndex_globalRowIndex")
 	window.TOURNAMENT_RESULTS = {
 		"1_0": "_Klim4ek_",
+		"1_5": "EmelyaX3",
 		"1_7": "SA1L_DX",
+		"1_11": "Fi6Ka",
 		"1_12": "mirilop_",
 		"1_13": "n1rteck",
+		"1_15": "MarFik910",
 		"1_16": "LfyZ_",
 		"1_18": "Ifritik",
+		"1_19": "gilines",
+		"1_20": "Forkiiss",
 		"1_24": "Fereden",
 		"1_27": "SlameR_",
 		"1_30": "Spear2",
@@ -925,8 +930,10 @@
 		"1_50": "___Dist___",
 		"1_52": "lord_volkOG",
 		"1_54": "Rai23visYT",
+		"1_55": "SPAGICH",
 		"1_57": "MsChiba",
 		"1_58": "MagmustX",
+		"1_60": "marik3k",
 		"1_61": "nezaderzhka"
 	};
 
