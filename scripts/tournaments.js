@@ -94,10 +94,15 @@
 		if (!window.TOURNAMENT_ROSTER) return null;
 		var roster = window.TOURNAMENT_ROSTER;
 
+		if (modeKey === 'finals') {
+			if (!window.TOURNAMENT_RESULTS) return null;
+			var fNick = window.TOURNAMENT_RESULTS[(colIndex + 3) + '_' + rowIndex];
+			if (!fNick) return null;
+			return roster.find(function (p) { return p.nick === fNick; }) || { nick: fNick, registered: true, seed: 0 };
+		}
+
 		if (colIndex === 0) {
-			if (modeKey === 'finals') {
-				return null;
-			} else if (modeKey === 'pool1') {
+			if (modeKey === 'pool1') {
 				return roster[rowIndex] || null;
 			} else if (modeKey === 'pool2') {
 				return roster[64 + rowIndex] || null;
@@ -107,7 +112,7 @@
 			return null;
 		}
 
-		if (modeKey === 'finals' || !window.TOURNAMENT_RESULTS) return null;
+		if (!window.TOURNAMENT_RESULTS) return null;
 		var offset = (modeKey === 'pool2') ? (64 >> colIndex) : 0;
 		var nick = window.TOURNAMENT_RESULTS[colIndex + '_' + (offset + rowIndex)];
 		if (!nick) return null;
