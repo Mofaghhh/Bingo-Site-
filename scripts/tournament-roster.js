@@ -509,17 +509,17 @@
 	},
 	{
 		"seed": 73,
-		"nick": "Слот 127",
-		"opponent": "Слот 128",
+		"nick": "Iwaoh",
+		"opponent": "DEECABRASS",
 		"matchType": "Случайный подбор",
-		"registered": false
+		"registered": true
 	},
 	{
 		"seed": 74,
-		"nick": "Слот 128",
-		"opponent": "Слот 127",
+		"nick": "DEECABRASS",
+		"opponent": "Iwaoh",
 		"matchType": "Случайный подбор",
-		"registered": false
+		"registered": true
 	},
 	{
 		"seed": 75,
@@ -929,6 +929,7 @@
 		"1_32": "AxooKnight",
 		"1_33": "GRIDoN_",
 		"1_35": "LLI_Jl_I0_X_U",
+		"1_36": "Iwaoh",
 		"1_38": "_1Atropine3_",
 		"1_39": "neAlexei4884",
 		"1_40": "karolparol",
