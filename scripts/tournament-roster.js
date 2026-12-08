@@ -933,7 +933,7 @@
 		"1_29": "chkeikka",
 		"1_30": "Spear2",
 		"1_31": "OnNebulaa",
-		"1_32": "AxooKnight",
+		"1_32": "Nikitos_Ultra",
 		"1_33": "GRIDoN_",
 		"1_34": "fuflik333",
 		"1_35": "Aznorak",
