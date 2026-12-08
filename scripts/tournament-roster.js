@@ -965,7 +965,8 @@
 		"1_60": "marik3k",
 		"1_61": "nezaderzhka",
 		"1_62": "lendysha1",
-		"1_63": "soniccost"
+		"1_63": "soniccost",
+		"2_4": "Alttera"
 	};
 
 	window.getPlayerAvatarUrl = function (nick, size) {
