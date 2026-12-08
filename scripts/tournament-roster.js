@@ -930,6 +930,7 @@
 		"1_26": "MrTobkins",
 		"1_27": "SlameR_",
 		"1_28": "SH4URM3N",
+		"1_29": "chkeikka",
 		"1_30": "Spear2",
 		"1_31": "OnNebulaa",
 		"1_32": "AxooKnight",

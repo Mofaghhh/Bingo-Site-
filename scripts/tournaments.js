@@ -850,11 +850,32 @@
 
 			if (bracketSearchClear) bracketSearchClear.style.display = 'block';
 
+			function getCurrentMatchInfo(player) {
+				var col = 0;
+				var gIdx = player.seed - 1;
+				var results = window.TOURNAMENT_RESULTS || {};
+				while (col < 6) {
+					var nextIdx = Math.floor(gIdx / 2);
+					if (results[(col + 1) + '_' + nextIdx] === player.nick) {
+						col++;
+						gIdx = nextIdx;
+					} else {
+						break;
+					}
+				}
+				if (col === 0) {
+					return { col: 0, opponent: player.opponent || null };
+				}
+				var partnerIdx = (gIdx % 2 === 0) ? (gIdx + 1) : (gIdx - 1);
+				return { col: col, opponent: results[col + '_' + partnerIdx] || null };
+			}
+
 			var roster = window.TOURNAMENT_ROSTER || [];
 			var matches = roster.filter(function (p) {
 				if (!p.registered) return false;
+				var info = getCurrentMatchInfo(p);
 				var nickMatch = p.nick && p.nick.toLowerCase().indexOf(q) !== -1;
-				var oppMatch = p.opponent && p.opponent.toLowerCase().indexOf(q) !== -1;
+				var oppMatch = info.opponent && info.opponent.toLowerCase().indexOf(q) !== -1;
 				return nickMatch || oppMatch;
 			});
 
@@ -907,10 +928,19 @@
 				nickRow.appendChild(nick);
 				nickRow.appendChild(seed);
 
+				var matchInfo = getCurrentMatchInfo(player);
+				var roundNamesRu = ['1/32', '1/16', '1/8', '1/4', '1/2', 'Финал'];
+				var roundNamesEn = ['R64', 'R32', 'R16', 'QF', 'SF', 'Final'];
+				var roundLabel = isRu ? (roundNamesRu[matchInfo.col] || '') : (roundNamesEn[matchInfo.col] || '');
 				var meta = document.createElement('span');
 				meta.className = 'bracket-search-meta';
-				var bracketLabel = player.seed <= 64 ? (isRu ? 'Сетка 1 (1–64)' : 'Bracket 1') : (isRu ? 'Сетка 2 (65–128)' : 'Bracket 2');
-				var vsLabel = player.opponent ? ((isRu ? 'против ' : 'vs ') + player.opponent) : '';
+				var bracketLabel = player.seed <= 64 ? (isRu ? 'Сетка 1' : 'Bracket 1') : (isRu ? 'Сетка 2' : 'Bracket 2');
+				var vsLabel = '';
+				if (matchInfo.opponent) {
+					vsLabel = roundLabel + ': ' + (isRu ? 'против ' : 'vs ') + matchInfo.opponent;
+				} else if (matchInfo.col > 0) {
+					vsLabel = roundLabel + ': ' + (isRu ? 'ждёт соперника' : 'awaiting opponent');
+				}
 				meta.textContent = bracketLabel + (vsLabel ? ' • ' + vsLabel : '');
 
 				info.appendChild(nickRow);
