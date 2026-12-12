@@ -146,13 +146,13 @@
 	{
 		"seed": 21,
 		"nick": "Mslan_G",
-		"opponent": "qStoryteller",
+		"opponent": "Nils9060",
 		"matchType": "Выбранная пара",
 		"registered": true
 	},
 	{
 		"seed": 22,
-		"nick": "qStoryteller",
+		"nick": "Nils9060",
 		"opponent": "Mslan_G",
 		"matchType": "Выбранная пара",
 		"registered": true
@@ -915,6 +915,7 @@
 		"1_7": "SA1L_DX",
 		"1_8": "Alttera",
 		"1_9": "SumberTheCreator",
+		"1_10": "Nils9060",
 		"1_11": "Fi6Ka",
 		"1_12": "mirilop_",
 		"1_13": "n1rteck",
