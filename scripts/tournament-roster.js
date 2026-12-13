@@ -971,9 +971,11 @@
 		"1_63": "soniccost",
 		"2_0": "_Klim4ek_",
 		"2_4": "Alttera",
+		"2_8": "LfyZ_",
 		"2_9": "gilines",
 		"2_11": "_Ne3",
 		"2_21": "PuFfpuFFchan",
+		"2_24": "WEAK_L",
 		"2_25": "___Dist___",
 		"2_27": "SPAGICH"
 	};
