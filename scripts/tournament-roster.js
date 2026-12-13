@@ -970,15 +970,23 @@
 		"1_62": "lendysha1",
 		"1_63": "soniccost",
 		"2_0": "_Klim4ek_",
+		"2_2": "Fowr0",
+		"2_3": "SA1L_DX",
 		"2_4": "Alttera",
 		"2_8": "LfyZ_",
 		"2_9": "gilines",
 		"2_10": "Pahtet__",
 		"2_11": "_Ne3",
+		"2_15": "Spear2",
+		"2_16": "GRIDoN_",
+		"2_19": "neAlexei4884",
+		"2_20": "Endercat1058",
 		"2_21": "PuFfpuFFchan",
+		"2_23": "ArtMine_",
 		"2_24": "WEAK_L",
 		"2_25": "___Dist___",
-		"2_27": "SPAGICH"
+		"2_27": "SPAGICH",
+		"2_28": "Aakariu"
 	};
 
 	window.getPlayerAvatarUrl = function (nick, size) {
