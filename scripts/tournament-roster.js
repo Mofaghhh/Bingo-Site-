@@ -988,7 +988,7 @@
 		"2_19": "neAlexei4884",
 		"2_20": "Endercat1058",
 		"2_21": "PuFfpuFFchan",
-		"2_22": "Koshee_",
+		"2_22": "UlUTeaUlU",
 		"2_23": "ArtMine_",
 		"2_24": "WEAK_L",
 		"2_25": "___Dist___",
