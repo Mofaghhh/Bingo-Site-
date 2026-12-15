@@ -992,12 +992,14 @@
 		"2_23": "ArtMine_",
 		"2_24": "WEAK_L",
 		"2_25": "___Dist___",
+		"2_26": "KypTu3aHku",
 		"2_27": "SPAGICH",
 		"2_28": "Aakariu",
 		"2_29": "MagmustX",
 		"2_30": "marik3k",
 		"2_31": "soniccost",
-		"3_5": "Pahtet__"
+		"3_5": "Pahtet__",
+		"3_12": "___Dist___"
 	};
 
 	window.getPlayerAvatarUrl = function (nick, size) {
