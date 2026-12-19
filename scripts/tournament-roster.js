@@ -1001,8 +1001,12 @@
 		"2_29": "MagmustX",
 		"2_30": "marik3k",
 		"2_31": "soniccost",
+		"3_4": "gilines",
 		"3_5": "Pahtet__",
-		"3_12": "___Dist___"
+		"3_7": "Spear2",
+		"3_12": "___Dist___",
+		"3_13": "KypTu3aHku",
+		"3_15": "marik3k"
 	};
 
 	window.getPlayerAvatarUrl = function (nick, size) {
