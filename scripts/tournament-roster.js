@@ -1017,8 +1017,7 @@
 		"3_13": "KypTu3aHku",
 		"3_15": "marik3k",
 		"4_0": "Fowr0",
-		"4_2": "Pahtet__",
-		"5_0": "Fowr0"
+		"4_2": "Pahtet__"
 	};
 
 	window.getPlayerAvatarUrl = function (nick, size) {
