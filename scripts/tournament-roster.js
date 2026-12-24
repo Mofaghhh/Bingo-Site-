@@ -1002,6 +1002,7 @@
 		"2_30": "marik3k",
 		"2_31": "soniccost",
 		"3_0": "DR_Coldness",
+		"3_1": "Fowr0",
 		"3_2": "Alttera",
 		"3_3": "ArisNight",
 		"3_4": "gilines",
@@ -1010,11 +1011,14 @@
 		"3_7": "Spear2",
 		"3_8": "fuflik333",
 		"3_9": "Iwaoh",
+		"3_10": "Endercat1058",
 		"3_11": "ArtMine_",
 		"3_12": "___Dist___",
 		"3_13": "KypTu3aHku",
 		"3_15": "marik3k",
-		"4_2": "Pahtet__"
+		"4_0": "Fowr0",
+		"4_2": "Pahtet__",
+		"5_0": "Fowr0"
 	};
 
 	window.getPlayerAvatarUrl = function (nick, size) {
