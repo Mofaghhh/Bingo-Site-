@@ -1018,7 +1018,9 @@
 		"3_14": "Aakariu",
 		"3_15": "marik3k",
 		"4_0": "Fowr0",
-		"4_2": "Pahtet__"
+		"4_1": "Alttera",
+		"4_2": "Pahtet__",
+		"4_3": "Spear2"
 	};
 
 	window.getPlayerAvatarUrl = function (nick, size) {
