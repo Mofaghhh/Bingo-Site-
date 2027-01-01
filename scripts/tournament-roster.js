@@ -1020,7 +1020,10 @@
 		"4_0": "Fowr0",
 		"4_1": "Alttera",
 		"4_2": "Pahtet__",
-		"4_3": "Spear2"
+		"4_3": "Spear2",
+		"4_4": "Iwaoh",
+		"4_5": "Endercat1058",
+		"4_6": "___Dist___"
 	};
 
 	window.getPlayerAvatarUrl = function (nick, size) {
